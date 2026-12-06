@@ -1,6 +1,6 @@
 {
-  "version": "0.8.11",
+  "version": "0.8.12",
   "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64",
   "encoding": "base64",
-  "notes": "アップデート欄と自動更新、ログイン再試行ガード、失敗リストの見える化、NAS同期ステータス、リスト一括追加を追加しました"
+  "notes": "アプリのアイコンを黒地に白いXに変更しました（Pixiv Saverと区別）"
 }
