@@ -1,6 +1,6 @@
 {
-  "version": "0.8.10",
+  "version": "0.8.11",
   "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64",
   "encoding": "base64",
-  "notes": "GitHubによる自動更新を設定しました"
+  "notes": "アップデート欄と自動更新、ログイン再試行ガード、失敗リストの見える化、NAS同期ステータス、リスト一括追加を追加しました"
 }
