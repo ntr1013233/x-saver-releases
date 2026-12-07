@@ -1,1 +1,1 @@
-{"version": "0.8.14", "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリーを強化しました。表示を「タイムライン」「写真」「動画」の3タブに分け、タイムラインではポスト本文とメディアをその場で表示します。写真・動画タブは返信を初期状態で除き、「返信も含める」で切り替えできます。"}
+{"version": "0.8.15", "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリーの拡大表示で画像をタップすると全画面表示になるようにしました（もう一度タップで戻ります）。"}
