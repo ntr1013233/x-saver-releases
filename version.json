@@ -1,6 +1,1 @@
-{
-  "version": "0.8.12",
-  "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64",
-  "encoding": "base64",
-  "notes": "アプリのアイコンを黒地に白いXに変更しました（Pixiv Saverと区別）"
-}
+{"version": "0.8.13", "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリー生成を追加しました。NAS同期後にスマホ用ギャラリー（index.html）を自動生成し、NASのWebサーバー経由でスマホのブラウザから保存したポストを閲覧できます。"}
