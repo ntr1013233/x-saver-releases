@@ -1,1 +1,1 @@
-{"version": "0.8.13", "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリー生成を追加しました。NAS同期後にスマホ用ギャラリー（index.html）を自動生成し、NASのWebサーバー経由でスマホのブラウザから保存したポストを閲覧できます。"}
+{"version": "0.8.14", "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリーを強化しました。表示を「タイムライン」「写真」「動画」の3タブに分け、タイムラインではポスト本文とメディアをその場で表示します。写真・動画タブは返信を初期状態で除き、「返信も含める」で切り替えできます。"}
