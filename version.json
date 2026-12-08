@@ -1,1 +1,1 @@
-{"version": "0.8.15", "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリーの拡大表示で画像をタップすると全画面表示になるようにしました（もう一度タップで戻ります）。"}
+{"version": "0.8.16", "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64", "encoding": "base64", "notes": "ログインガードを修正しました。ログイン画面を開いた時刻を試行として記録し、制限を記録し忘れた試行でも試行時刻＋24時間を次の目安として表示します。後から制限を記録しても24時間は試行時刻から数え、「試行しなかった」ボタンで未記録を取り消せます。"}
