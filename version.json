@@ -1,1 +1,1 @@
-{"version": "0.8.25", "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64", "encoding": "base64", "notes": "保存済みタイムラインが黒い画面のままになる場合への対策です。エラー時は画面上部に文面を表示し、描画プロセスが落ちたら自動で再読み込みします。アカウント一覧ボタンの重複も修正しました。"}
+{"version": "0.8.26", "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64", "encoding": "base64", "notes": "アカウントごと完全削除と、引用リツイートだけ削除・絞り込みを追加しました。すべてのアカウントの選択リストも並び替え（アカウント件数など）に追随します。"}
