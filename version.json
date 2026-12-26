@@ -1,1 +1,1 @@
-{"version": "0.8.26", "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64", "encoding": "base64", "notes": "アカウントごと完全削除と、引用リツイートだけ削除・絞り込みを追加しました。すべてのアカウントの選択リストも並び替え（アカウント件数など）に追随します。"}
+{"version": "0.8.27", "url": "https://raw.githubusercontent.com/ntr1013233/x-saver-releases/main/x-saver-update.zip.b64", "encoding": "base64", "notes": "ウォッチリスト（50人まで）、リスト（50件まで・1リスト500アカウントまで）、自動タグ付けルール（100件まで）に残っていた上限をなくしました。旧上限を超えて登録しても再起動で切り捨てられません。"}
